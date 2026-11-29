@@ -9915,5 +9915,277 @@
   "kind": "word",
   "date": "2026-11-23",
   "vid": "sY1Lcs0-Jjk"
+ },
+ {
+  "en": "I'm so excited.",
+  "ko": "정말 신나요.",
+  "when_ko": "기대되는 일을 앞두고 들뜬 마음을 말할 때",
+  "why_ko": "excited 는 내가 신난 상태이고, exciting 은 어떤 일이 신나게 만드는 것입니다. 내 기분을 말할 때는 excited 입니다.",
+  "timecode": "00:23",
+  "example_en": "Tomorrow is my first day in Paris, and I'm so excited.",
+  "example_ko": "내일이 파리에서의 첫날이라 정말 신나요.",
+  "cloze_en": "Tomorrow is my first day in Paris, and I'm so ___.",
+  "cloze_answer": "excited",
+  "cloze_wrong": [
+   "exciting",
+   "nervous",
+   "tired"
+  ],
+  "kind": "expr",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "Let's go get some food.",
+  "ko": "뭐 좀 먹으러 가자.",
+  "when_ko": "같이 있는 사람에게 밥 먹으러 가자고 할 때",
+  "why_ko": "go get 은 '가서 사 오다'를 한 번에 붙여 말하는 것이라 go 와 get 사이에 아무것도 넣지 않습니다.",
+  "timecode": "00:44",
+  "example_en": "We have an hour, so let's go get some food.",
+  "example_ko": "한 시간 있으니까 뭐 좀 먹으러 가자.",
+  "cloze_en": "We have an hour, so let's go ___ some food.",
+  "cloze_answer": "get",
+  "cloze_wrong": [
+   "make",
+   "cook",
+   "take"
+  ],
+  "kind": "expr",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "Can I get two hot chocolates?",
+  "ko": "핫초코 두 잔 주실래요?",
+  "when_ko": "카페나 가게에서 음료나 음식을 주문할 때",
+  "why_ko": "주문할 때는 '내가 받을 수 있을까요?'라는 뜻으로 get 을 씁니다. give 는 내가 주는 것이라 반대가 됩니다.",
+  "timecode": "03:54",
+  "example_en": "Hi, can I get two hot chocolates, please?",
+  "example_ko": "안녕하세요, 핫초코 두 잔 주시겠어요?",
+  "cloze_en": "Hi, can I ___ two hot chocolates, please?",
+  "cloze_answer": "get",
+  "cloze_wrong": [
+   "give",
+   "take",
+   "bring"
+  ],
+  "kind": "expr",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "Nice to meet you.",
+  "ko": "만나서 반가워요.",
+  "when_ko": "처음 만난 사람과 인사하거나 헤어질 때",
+  "why_ko": "처음 만난 사람에게는 meet 를 쓰고, 아는 사람을 다시 만났을 때는 see 를 씁니다.",
+  "timecode": "02:06",
+  "example_en": "It was really nice to meet you.",
+  "example_ko": "만나서 정말 반가웠어요.",
+  "cloze_en": "It was really nice to ___ you.",
+  "cloze_answer": "meet",
+  "cloze_wrong": [
+   "see",
+   "know",
+   "find"
+  ],
+  "kind": "expr",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "I can't wait to see it.",
+  "ko": "빨리 보고 싶어요.",
+  "when_ko": "어떤 것을 보게 될 날이 몹시 기다려질 때",
+  "why_ko": "can't wait 은 '기다리기 힘들 만큼 하고 싶다'는 덩어리라서 wait 자리를 다른 낱말로 바꾸면 그 느낌이 사라집니다.",
+  "timecode": "03:15",
+  "example_en": "I heard the new park is beautiful, and I can't wait to see it.",
+  "example_ko": "새 공원이 예쁘다던데 빨리 보고 싶어요.",
+  "cloze_en": "I heard the new park is beautiful, and I can't ___ to see it.",
+  "cloze_answer": "wait",
+  "cloze_wrong": [
+   "stop",
+   "try",
+   "hope"
+  ],
+  "kind": "expr",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "Go check it out.",
+  "ko": "가서 한번 봐요.",
+  "when_ko": "괜찮은 가게나 장소를 남에게 추천할 때",
+  "why_ko": "check out 은 '가서 구경하다'라는 짝이고, it 은 check 와 out 사이에 들어갑니다. check out it 이라고 하지 않습니다.",
+  "timecode": "01:57",
+  "example_en": "There's a great cafe near the station, so go check it out.",
+  "example_ko": "역 근처에 좋은 카페가 있으니까 가서 한번 봐요.",
+  "cloze_en": "There's a great cafe near the station, so go ___ it out.",
+  "cloze_answer": "check",
+  "cloze_wrong": [
+   "try",
+   "take",
+   "find"
+  ],
+  "kind": "expr",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "You can drop us off right here.",
+  "ko": "여기서 내려 주시면 돼요.",
+  "when_ko": "택시나 남의 차에서 내리고 싶은 곳을 말할 때",
+  "why_ko": "drop off 가 '내려 주다'이고, 내리는 사람이 drop 과 off 사이에 들어갑니다. 혼자 탔으면 us 대신 me 를 넣습니다.",
+  "timecode": "06:42",
+  "example_en": "You can drop me off right here, thanks.",
+  "example_ko": "여기서 내려 주시면 돼요, 고맙습니다.",
+  "cloze_en": "You can drop me ___ right here, thanks.",
+  "cloze_answer": "off",
+  "cloze_wrong": [
+   "out",
+   "down",
+   "in"
+  ],
+  "kind": "expr",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "Have a good night.",
+  "ko": "좋은 밤 보내세요.",
+  "when_ko": "저녁에 헤어지면서 인사할 때",
+  "why_ko": "좋은 시간을 '보내다'는 have 로 말합니다. Have a good day 와 같은 모양입니다.",
+  "timecode": "06:49",
+  "example_en": "Thanks for dinner, and have a good night.",
+  "example_ko": "저녁 고마워요, 좋은 밤 보내세요.",
+  "cloze_en": "Thanks for dinner, and ___ a good night.",
+  "cloze_answer": "have",
+  "cloze_wrong": [
+   "get",
+   "take",
+   "make"
+  ],
+  "kind": "expr",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "stadium",
+  "ko": "경기장",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 gym 이 있지만 그건 실내 체육관이고, stadium 은 관중석이 빙 둘러싼 큰 야외 경기장입니다.",
+  "timecode": "00:10",
+  "example_en": "We met outside the stadium.",
+  "example_ko": "우리는 경기장 밖에서 만났어요.",
+  "kind": "word",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "huge",
+  "ko": "엄청 큰",
+  "pos": "형용사",
+  "why_ko": "비슷한 말로 big 이 있지만 huge 는 놀랄 만큼 아주 클 때 씁니다.",
+  "timecode": "00:10",
+  "example_en": "This hotel room is huge.",
+  "example_ko": "이 호텔 방은 엄청 커요.",
+  "kind": "word",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "beer",
+  "ko": "맥주",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 wine 이 있지만 그건 포도로 만든 술이고, beer 는 거품이 있는 맥주입니다.",
+  "timecode": "00:36",
+  "example_en": "Two beers, please.",
+  "example_ko": "맥주 두 잔 주세요.",
+  "kind": "word",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "parking lot",
+  "ko": "주차장",
+  "pos": "명사",
+  "why_ko": "parking 만 쓰면 '주차하기'이고, 차를 세우는 장소를 말할 때는 lot 을 붙입니다.",
+  "timecode": "00:33",
+  "example_en": "The parking lot is full.",
+  "example_ko": "주차장이 꽉 찼어요.",
+  "kind": "word",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "crazy",
+  "ko": "정신없는, 대단한",
+  "pos": "형용사",
+  "why_ko": "비슷한 말로 busy 가 있지만 busy 는 그냥 바쁜 것이고, crazy 는 놀랄 만큼 정신없고 대단할 때 씁니다.",
+  "timecode": "01:07",
+  "example_en": "The traffic is crazy today.",
+  "example_ko": "오늘 차가 엄청 막혀요.",
+  "kind": "word",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "spot",
+  "ko": "자리, 장소",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 seat 가 있지만 seat 는 앉는 좌석이고, spot 은 무언가 하기 좋은 장소입니다.",
+  "timecode": "01:40",
+  "example_en": "This is a nice spot.",
+  "example_ko": "여기 자리 좋네요.",
+  "kind": "word",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "early",
+  "ko": "일찍",
+  "pos": "부사",
+  "why_ko": "비슷한 말로 soon 이 있지만 soon 은 '곧'이고, early 는 정해진 때보다 이르게입니다.",
+  "timecode": "06:02",
+  "example_en": "I got up early today.",
+  "example_ko": "오늘 일찍 일어났어요.",
+  "kind": "word",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "drink",
+  "ko": "마시다",
+  "pos": "동사",
+  "why_ko": "eat 는 씹어 먹는 음식에 쓰고, drink 는 물·커피·술처럼 마실 것에 씁니다.",
+  "timecode": "00:36",
+  "example_en": "I don't drink coffee.",
+  "example_ko": "저는 커피를 안 마셔요.",
+  "kind": "word",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "enjoy",
+  "ko": "즐기다",
+  "pos": "동사",
+  "why_ko": "비슷한 말로 like 가 있지만 like 는 좋아하는 마음이고, enjoy 는 그 일을 즐겁게 하고 있는 것입니다.",
+  "timecode": "00:47",
+  "example_en": "Enjoy your meal.",
+  "example_ko": "맛있게 드세요.",
+  "kind": "word",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
+ },
+ {
+  "en": "almost",
+  "ko": "거의",
+  "pos": "부사",
+  "why_ko": "비슷한 말로 most 가 있지만 most 는 '대부분'이고, almost 는 '거의 다 됐다'는 뜻입니다.",
+  "timecode": "05:04",
+  "example_en": "I'm almost there.",
+  "example_ko": "거의 다 왔어요.",
+  "kind": "word",
+  "date": "2026-11-30",
+  "vid": "nlDmB4on748"
  }
 ]
