@@ -10187,5 +10187,277 @@
   "kind": "word",
   "date": "2026-11-30",
   "vid": "nlDmB4on748"
+ },
+ {
+  "en": "Can you introduce yourself?",
+  "ko": "자기소개 좀 해 주실래요?",
+  "when_ko": "처음 만난 사람에게 이름과 하는 일을 말해 달라고 부탁할 때",
+  "why_ko": "introduce 는 처음 만난 자리에서 누구인지 알릴 때 쓰는 말이고, 그 대상이 상대 자신이라 yourself 가 붙습니다.",
+  "timecode": "00:28",
+  "example_en": "Before we start, can you introduce yourself?",
+  "example_ko": "시작하기 전에 자기소개 좀 해 주실래요?",
+  "cloze_en": "Before we start, can you ___ yourself?",
+  "cloze_answer": "introduce",
+  "cloze_wrong": [
+   "present",
+   "show",
+   "tell"
+  ],
+  "kind": "expr",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "Can you tell me a little bit more?",
+  "ko": "조금 더 이야기해 줄 수 있어요?",
+  "when_ko": "상대 이야기가 궁금해서 더 듣고 싶을 때",
+  "why_ko": "say 뒤에는 사람이 바로 못 오지만 tell 은 tell me 처럼 사람이 바로 옵니다.",
+  "timecode": "02:00",
+  "example_en": "That sounds interesting, so can you tell me a little bit more?",
+  "example_ko": "재미있네요, 조금 더 이야기해 줄 수 있어요?",
+  "cloze_en": "That sounds interesting, so can you ___ me a little bit more?",
+  "cloze_answer": "tell",
+  "cloze_wrong": [
+   "show",
+   "give",
+   "teach"
+  ],
+  "kind": "expr",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "I love renting a car.",
+  "ko": "저는 차 빌리는 걸 정말 좋아해요.",
+  "when_ko": "여행할 때 내가 좋아하는 방식을 말할 때",
+  "why_ko": "돈을 내고 빌리는 것은 rent, 친구에게 공짜로 빌리는 것은 borrow 입니다. love 뒤에는 -ing 꼴이 옵니다.",
+  "timecode": "03:15",
+  "example_en": "When I travel, I love renting a car.",
+  "example_ko": "여행할 때 저는 차 빌리는 걸 정말 좋아해요.",
+  "cloze_en": "When I travel, I love ___ a car.",
+  "cloze_answer": "renting",
+  "cloze_wrong": [
+   "borrowing",
+   "lending",
+   "buying"
+  ],
+  "kind": "expr",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "Sorry, I couldn't understand that.",
+  "ko": "죄송해요, 방금 말을 못 알아들었어요.",
+  "when_ko": "상대 말이 빠르거나 억양이 낯설어 알아듣지 못했을 때",
+  "why_ko": "understand 는 무슨 말인지 알아듣는 것입니다. 소리를 못 들은 것(hear)과 달리, 들었지만 뜻을 못 잡았을 때 씁니다.",
+  "timecode": "06:07",
+  "example_en": "Sorry, I couldn't understand that, so can you say it again?",
+  "example_ko": "죄송해요, 못 알아들었는데 다시 말해 줄 수 있어요?",
+  "cloze_en": "Sorry, I couldn't ___ that, so can you say it again?",
+  "cloze_answer": "understand",
+  "cloze_wrong": [
+   "know",
+   "remember",
+   "find"
+  ],
+  "kind": "expr",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "It makes sense.",
+  "ko": "말이 되네요. / 이해돼요.",
+  "when_ko": "상대 설명을 듣고 이제 알겠다고 맞장구칠 때",
+  "why_ko": "우리말은 '말이 된다' 지만 영어는 sense 를 '만든다(make)' 고 말합니다. it 뒤라서 makes 입니다.",
+  "timecode": "10:05",
+  "example_en": "Oh, now it makes sense.",
+  "example_ko": "아, 이제 이해가 되네요.",
+  "cloze_en": "Oh, now it ___ sense.",
+  "cloze_answer": "makes",
+  "cloze_wrong": [
+   "has",
+   "gives",
+   "takes"
+  ],
+  "kind": "expr",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "Thank you for hosting me.",
+  "ko": "재워 주셔서(맞아 주셔서) 고마워요.",
+  "when_ko": "남의 집이나 숙소에 머물다 떠나며 주인에게 인사할 때",
+  "why_ko": "무엇이 고마운지 붙일 때는 Thank you for 로 for 를 쓰고, 그 뒤 동작은 -ing 꼴로 씁니다.",
+  "timecode": "10:43",
+  "example_en": "Thank you for hosting me this weekend.",
+  "example_ko": "이번 주말에 머물게 해 줘서 고마워요.",
+  "cloze_en": "Thank you ___ hosting me this weekend.",
+  "cloze_answer": "for",
+  "cloze_wrong": [
+   "to",
+   "about",
+   "with"
+  ],
+  "kind": "expr",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "Nice catching up.",
+  "ko": "오랜만에 얘기 나눠서 좋았어요.",
+  "when_ko": "오랜만에 만난 친구와 수다를 떨고 헤어질 때",
+  "why_ko": "catch up 은 그동안 못 나눈 이야기를 따라잡는 것이고, Nice 뒤에서는 catching 처럼 -ing 꼴이 됩니다.",
+  "timecode": "10:44",
+  "example_en": "Nice catching up, and let's talk again soon.",
+  "example_ko": "오랜만에 얘기해서 좋았어, 또 곧 얘기하자.",
+  "cloze_en": "Nice ___ up, and let's talk again soon.",
+  "cloze_answer": "catching",
+  "cloze_wrong": [
+   "catch",
+   "caught",
+   "meeting"
+  ],
+  "kind": "expr",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "Same to you.",
+  "ko": "당신도요.",
+  "when_ko": "상대가 '좋은 하루 보내요' 같은 인사를 했을 때 그대로 돌려줄 때",
+  "why_ko": "상대가 해 준 좋은 말을 똑같이 돌려준다는 뜻이라 same 을 씁니다. too 나 also 는 이 자리에 오지 않습니다.",
+  "timecode": "10:50",
+  "example_en": "Thanks, and same to you.",
+  "example_ko": "고마워요, 당신도요.",
+  "cloze_en": "Thanks, and ___ to you.",
+  "cloze_answer": "same",
+  "cloze_wrong": [
+   "also",
+   "too",
+   "so"
+  ],
+  "kind": "expr",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "customer",
+  "ko": "손님, 고객",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 guest 가 있지만 그건 초대받은 손님이고, customer 는 가게에서 돈을 내는 손님입니다.",
+  "timecode": "05:13",
+  "example_en": "The customer wants a refund.",
+  "example_ko": "그 손님이 환불을 원해요.",
+  "kind": "word",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "practice",
+  "ko": "연습하다",
+  "pos": "동사",
+  "why_ko": "비슷한 말로 study 가 있지만 그건 책으로 배우는 것이고, practice 는 직접 여러 번 해 보는 것입니다.",
+  "timecode": "07:30",
+  "example_en": "I practice English every day.",
+  "example_ko": "저는 매일 영어를 연습해요.",
+  "kind": "word",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "confident",
+  "ko": "자신감 있는",
+  "pos": "형용사",
+  "why_ko": "비슷하게 생긴 comfortable 은 편안한 것이고, confident 는 자신 있는 것입니다.",
+  "timecode": "08:04",
+  "example_en": "She looks very confident today.",
+  "example_ko": "그녀는 오늘 아주 자신 있어 보여요.",
+  "kind": "word",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "loud",
+  "ko": "(소리가) 큰, 시끄러운",
+  "pos": "형용사",
+  "why_ko": "비슷한 말로 big 이 있지만 그건 크기가 큰 것이고, loud 는 소리가 큰 것입니다.",
+  "timecode": "08:01",
+  "example_en": "The music is too loud.",
+  "example_ko": "음악 소리가 너무 커요.",
+  "kind": "word",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "huge",
+  "ko": "엄청 큰",
+  "pos": "형용사",
+  "why_ko": "비슷한 말로 big 이 있지만 huge 는 놀랄 만큼 아주 클 때 씁니다.",
+  "timecode": "02:38",
+  "example_en": "This hotel room is huge!",
+  "example_ko": "이 호텔 방 엄청 커요!",
+  "kind": "word",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "common",
+  "ko": "흔한",
+  "pos": "형용사",
+  "why_ko": "비슷한 말로 normal 이 있지만 그건 이상하지 않은 것이고, common 은 여기저기서 자주 보이는 것입니다.",
+  "timecode": "02:09",
+  "example_en": "This name is very common here.",
+  "example_ko": "이 이름은 여기서 아주 흔해요.",
+  "kind": "word",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "important",
+  "ko": "중요한",
+  "pos": "형용사",
+  "why_ko": "비슷한 말로 necessary 가 있지만 그건 꼭 있어야 하는 것이고, important 는 무게가 큰 것을 말합니다.",
+  "timecode": "03:33",
+  "example_en": "Sleep is very important.",
+  "example_ko": "잠은 아주 중요해요.",
+  "kind": "word",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "remember",
+  "ko": "기억하다",
+  "pos": "동사",
+  "why_ko": "비슷한 말로 remind 가 있지만 그건 남에게 떠올리게 해 주는 것이고, remember 는 내가 기억하는 것입니다.",
+  "timecode": "08:53",
+  "example_en": "I don't remember his name.",
+  "example_ko": "그 사람 이름이 기억 안 나요.",
+  "kind": "word",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "graduate",
+  "ko": "졸업하다",
+  "pos": "동사",
+  "why_ko": "비슷한 말로 finish 가 있지만 학교 과정을 다 마친 것은 graduate 로 말합니다.",
+  "timecode": "00:57",
+  "example_en": "I graduated from college last year.",
+  "example_ko": "저는 작년에 대학을 졸업했어요.",
+  "kind": "word",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "helpful",
+  "ko": "도움이 되는",
+  "pos": "형용사",
+  "why_ko": "비슷한 말로 help 가 있지만 그건 돕는 동작이고, helpful 은 '도움이 되는' 이라는 모습을 말합니다.",
+  "timecode": "08:39",
+  "example_en": "Thanks, that was very helpful.",
+  "example_ko": "고마워요, 정말 도움이 됐어요.",
+  "kind": "word",
+  "date": "2026-12-03",
+  "vid": "C5j-nc5Iyiw"
  }
 ]
