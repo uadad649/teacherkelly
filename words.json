@@ -10459,5 +10459,277 @@
   "kind": "word",
   "date": "2026-12-03",
   "vid": "C5j-nc5Iyiw"
+ },
+ {
+  "en": "I'll do a large matcha latte.",
+  "ko": "라지 사이즈 말차 라테로 할게요.",
+  "when_ko": "카페나 식당에서 '이걸로 주세요' 하고 주문할 때",
+  "why_ko": "여기서 do 는 '하다'가 아니라 '이걸로 할게요'라는 주문 말입니다. I'll do 뒤에 메뉴를 바로 붙이면 됩니다.",
+  "timecode": "01:46",
+  "example_en": "I'll do a small iced coffee, please.",
+  "example_ko": "작은 사이즈 아이스커피로 주세요.",
+  "cloze_en": "I'll ___ a small iced coffee, please.",
+  "cloze_answer": "do",
+  "cloze_wrong": [
+   "make",
+   "bring",
+   "drink"
+  ],
+  "kind": "expr",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "Can I pay with a card?",
+  "ko": "카드로 계산해도 되나요?",
+  "when_ko": "계산대에서 카드가 되는지 물을 때",
+  "why_ko": "'카드로 낸다'는 pay with a card 입니다. pay for 는 '무엇의 값을 낸다'는 말이라 뜻이 달라집니다.",
+  "timecode": "03:59",
+  "example_en": "Hi, can I pay with a card here?",
+  "example_ko": "안녕하세요, 여기 카드로 계산돼요?",
+  "cloze_en": "Hi, can I pay ___ a card here?",
+  "cloze_answer": "with",
+  "cloze_wrong": [
+   "for",
+   "to",
+   "from"
+  ],
+  "kind": "expr",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "How long does it take?",
+  "ko": "얼마나 걸려요?",
+  "when_ko": "어디까지 가는 데 시간이 얼마나 걸리는지 물을 때",
+  "why_ko": "시간은 How long 으로 묻습니다. How far 는 거리, How much 는 돈을 묻는 말입니다.",
+  "timecode": "08:32",
+  "example_en": "How long does it take to get to the airport?",
+  "example_ko": "공항까지 가는 데 얼마나 걸려요?",
+  "cloze_en": "How ___ does it take to get to the airport?",
+  "cloze_answer": "long",
+  "cloze_wrong": [
+   "much",
+   "far",
+   "often"
+  ],
+  "kind": "expr",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "Is it within walking distance?",
+  "ko": "걸어서 갈 수 있는 거리예요?",
+  "when_ko": "어떤 곳이 걸어갈 만큼 가까운지 물을 때",
+  "why_ko": "walking distance 가 '걸어갈 수 있는 거리'라는 한 덩어리입니다. driving distance 는 차로 갈 거리라서 뜻이 달라집니다.",
+  "timecode": "09:58",
+  "example_en": "Is the beach within walking distance?",
+  "example_ko": "해변까지 걸어갈 수 있는 거리예요?",
+  "cloze_en": "Is the beach within ___ distance?",
+  "cloze_answer": "walking",
+  "cloze_wrong": [
+   "driving",
+   "biking",
+   "running"
+  ],
+  "kind": "expr",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "Do you offer luggage storage?",
+  "ko": "짐 보관 서비스 있나요?",
+  "when_ko": "호텔에서 체크아웃 뒤에 짐을 맡길 수 있는지 물을 때",
+  "why_ko": "offer 는 가게나 호텔이 손님에게 '제공한다'는 말입니다. need 나 want 를 넣으면 손님에게 묻는 말이 되어 버립니다.",
+  "timecode": "11:02",
+  "example_en": "Do you offer luggage storage after check-out?",
+  "example_ko": "체크아웃 후에 짐 보관해 주시나요?",
+  "cloze_en": "Do you ___ luggage storage after check-out?",
+  "cloze_answer": "offer",
+  "cloze_wrong": [
+   "need",
+   "want",
+   "use"
+  ],
+  "kind": "expr",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "Have you ever been to Europe?",
+  "ko": "유럽에 가 본 적 있어요?",
+  "when_ko": "상대에게 어떤 곳에 가 본 적이 있는지 물을 때",
+  "why_ko": "'가 본 적'은 gone 이 아니라 been to 를 씁니다. Have you ever 를 앞에 두면 '~해 본 적 있어요?'가 됩니다.",
+  "timecode": "13:18",
+  "example_en": "Have you ever been to Busan?",
+  "example_ko": "부산에 가 본 적 있어요?",
+  "cloze_en": "Have you ever ___ to Busan?",
+  "cloze_answer": "been",
+  "cloze_wrong": [
+   "gone",
+   "went",
+   "go"
+  ],
+  "kind": "expr",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "What brought you to Korea?",
+  "ko": "한국엔 어쩐 일로 오셨어요?",
+  "when_ko": "새로 온 사람에게 여기 온 이유를 부드럽게 물을 때",
+  "why_ko": "Why did you come 보다 부드럽게 '무엇이 당신을 여기로 데려왔나요'라고 묻는 말입니다. bought(샀다)와 헷갈리지 마세요.",
+  "timecode": "15:33",
+  "example_en": "So what brought you to Seoul?",
+  "example_ko": "그래서 서울엔 어쩐 일로 오셨어요?",
+  "cloze_en": "So what ___ you to Seoul?",
+  "cloze_answer": "brought",
+  "cloze_wrong": [
+   "bought",
+   "took",
+   "sent"
+  ],
+  "kind": "expr",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "Let me help you.",
+  "ko": "제가 도와드릴게요.",
+  "when_ko": "짐이 무겁거나 곤란해 보이는 사람에게 돕겠다고 나설 때",
+  "why_ko": "Let me 는 '내가 ~할게요'라고 나서는 말이고, 뒤에 help 가 to 없이 바로 붙습니다.",
+  "timecode": "19:00",
+  "example_en": "That bag looks heavy. Let me help you.",
+  "example_ko": "그 가방 무거워 보이네요. 제가 도와드릴게요.",
+  "cloze_en": "That bag looks heavy. ___ me help you.",
+  "cloze_answer": "Let",
+  "cloze_wrong": [
+   "Make",
+   "Have",
+   "Can"
+  ],
+  "kind": "expr",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "cash",
+  "ko": "현금",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 money 가 있지만, cash 는 카드가 아닌 지폐·동전 현금을 콕 집을 때 씁니다.",
+  "timecode": "04:04",
+  "example_en": "I only have cash.",
+  "example_ko": "저 현금밖에 없어요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "change",
+  "ko": "잔돈, 거스름돈",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 coin 이 있지만, change 는 거슬러 받는 잔돈 전체를 말합니다.",
+  "timecode": "04:32",
+  "example_en": "Keep the change.",
+  "example_ko": "잔돈은 가지세요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "bill",
+  "ko": "지폐",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 coin 이 있지만 그건 동전이고, bill 은 종이돈입니다. 식당 계산서도 bill 이라고 합니다.",
+  "timecode": "04:29",
+  "example_en": "I only have big bills.",
+  "example_ko": "큰 지폐밖에 없어요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "counter",
+  "ko": "계산대, 창구",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 desk 가 있지만, counter 는 서서 계산하거나 짐을 맡기는 긴 판대를 말합니다.",
+  "timecode": "05:59",
+  "example_en": "Please pay at the counter.",
+  "example_ko": "계산대에서 계산해 주세요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "traffic",
+  "ko": "교통(길에 다니는 차들)",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 road 가 있지만, road 는 길 자체이고 traffic 은 길 위의 차들, 막히는 정도를 말합니다.",
+  "timecode": "08:35",
+  "example_en": "Traffic is really bad today.",
+  "example_ko": "오늘 길이 정말 막혀요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "laundry",
+  "ko": "빨래, 세탁물",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 wash 가 있지만, wash 는 씻는 동작이고 laundry 는 빨랫감이나 세탁 서비스를 말합니다.",
+  "timecode": "11:34",
+  "example_en": "Where can I do laundry?",
+  "example_ko": "빨래는 어디서 할 수 있어요?",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "form",
+  "ko": "양식, 서류",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 paper 가 있지만, form 은 이름·주소 같은 칸을 채워 넣는 서류를 말합니다.",
+  "timecode": "11:36",
+  "example_en": "Please fill out this form.",
+  "example_ko": "이 양식을 작성해 주세요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "headache",
+  "ko": "두통",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 pain 이 있지만, pain 은 아픔 전체이고 headache 는 머리가 아픈 것만 말합니다.",
+  "timecode": "15:43",
+  "example_en": "I have a bad headache.",
+  "example_ko": "머리가 많이 아파요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "swamped",
+  "ko": "일에 파묻힐 만큼 바쁜",
+  "pos": "형용사",
+  "why_ko": "비슷한 말로 busy 가 있지만, swamped 는 할 일이 넘쳐서 정신없을 만큼 바쁠 때 씁니다.",
+  "timecode": "22:36",
+  "example_en": "Sorry, I'm swamped today.",
+  "example_ko": "미안해요, 오늘 정신없이 바빠요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "appetizer",
+  "ko": "애피타이저, 전채 요리",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 side dish 가 있지만, side dish 는 곁들이는 반찬이고 appetizer 는 메인 요리 전에 먼저 먹는 요리입니다.",
+  "timecode": "02:50",
+  "example_en": "We'll get an appetizer first.",
+  "example_ko": "애피타이저 먼저 시킬게요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PQT-hHGh99g"
  }
 ]
