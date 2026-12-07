@@ -10731,5 +10731,277 @@
   "kind": "word",
   "date": "2026-12-07",
   "vid": "PQT-hHGh99g"
+ },
+ {
+  "en": "I'm getting ready for work.",
+  "ko": "출근 준비 중이에요.",
+  "when_ko": "아침에 누가 지금 뭐 하냐고 물을 때",
+  "why_ko": "ready 는 준비가 끝난 상태이고, 준비를 하는 중이라고 할 때는 앞에 getting 을 붙입니다.",
+  "timecode": "00:17",
+  "example_en": "I'm getting ready for work, so I'll call you later.",
+  "example_ko": "출근 준비 중이라 나중에 전화할게요.",
+  "cloze_en": "I'm ___ ready for work, so I'll call you later.",
+  "cloze_answer": "getting",
+  "cloze_wrong": [
+   "going",
+   "making",
+   "taking"
+  ],
+  "kind": "expr",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "What do you want for breakfast?",
+  "ko": "아침 뭐 먹을래요?",
+  "when_ko": "같이 있는 사람에게 아침 메뉴를 물을 때",
+  "why_ko": "'아침으로'는 for breakfast 로 말하고, 원하는 것을 물을 때는 What do you want 로 시작합니다.",
+  "timecode": "00:43",
+  "example_en": "What do you want for breakfast, eggs or toast?",
+  "example_ko": "아침으로 뭐 먹을래요, 달걀이요 아니면 토스트요?",
+  "cloze_en": "What do you want ___ breakfast, eggs or toast?",
+  "cloze_answer": "for",
+  "cloze_wrong": [
+   "to",
+   "at",
+   "in"
+  ],
+  "kind": "expr",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "Let's get some breakfast.",
+  "ko": "아침 먹으러 가요.",
+  "when_ko": "같이 있는 사람에게 아침 먹자고 할 때",
+  "why_ko": "eat 도 되지만 get 은 사러 가거나 챙겨 먹는 느낌까지 담고 있어서 대화에서 더 자주 씁니다.",
+  "timecode": "02:01",
+  "example_en": "We have time, so let's get some breakfast.",
+  "example_ko": "시간 있으니까 아침 먹으러 가요.",
+  "cloze_en": "We have time, so let's ___ some breakfast.",
+  "cloze_answer": "get",
+  "cloze_wrong": [
+   "take",
+   "do",
+   "make"
+  ],
+  "kind": "expr",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "Are you ready to go?",
+  "ko": "갈 준비 됐어요?",
+  "when_ko": "나가기 직전에 같이 갈 사람에게 물을 때",
+  "why_ko": "ready 뒤에 할 일을 붙일 때는 to 를 넣어서 ready to go 라고 합니다.",
+  "timecode": "02:51",
+  "example_en": "Are you ready to go to the airport?",
+  "example_ko": "공항 갈 준비 됐어요?",
+  "cloze_en": "Are you ___ to go to the airport?",
+  "cloze_answer": "ready",
+  "cloze_wrong": [
+   "able",
+   "free",
+   "going"
+  ],
+  "kind": "expr",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "A tea and a sandwich to go.",
+  "ko": "차 한 잔이랑 샌드위치 하나, 포장이요.",
+  "when_ko": "카페에서 들고 나갈 거라고 하면서 주문할 때",
+  "why_ko": "가게에서 먹지 않고 들고 나갈 때는 주문 끝에 to go 만 붙이면 됩니다.",
+  "timecode": "02:45",
+  "example_en": "Can I get a tea and a sandwich to go?",
+  "example_ko": "차랑 샌드위치 포장으로 주실래요?",
+  "cloze_en": "Can I get a tea and a sandwich ___?",
+  "cloze_answer": "to go",
+  "cloze_wrong": [
+   "for here",
+   "to take",
+   "for go"
+  ],
+  "kind": "expr",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "We made it.",
+  "ko": "(결국) 도착했어요.",
+  "when_ko": "늦을까 봐 걱정했는데 결국 도착했을 때",
+  "why_ko": "arrive 와 달리 make it 은 '애써서 결국 해냈다'는 느낌이라 아슬아슬하게 도착했을 때 씁니다.",
+  "timecode": "02:56",
+  "example_en": "We made it to the airport just in time.",
+  "example_ko": "아슬아슬하게 공항에 도착했어요.",
+  "cloze_en": "We ___ it to the airport just in time.",
+  "cloze_answer": "made",
+  "cloze_wrong": [
+   "make",
+   "did",
+   "got"
+  ],
+  "kind": "expr",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "I got here on time.",
+  "ko": "제시간에 도착했어요.",
+  "when_ko": "약속 장소에 늦지 않고 왔다고 말할 때",
+  "why_ko": "정해진 시간에 딱 맞춰 왔을 때는 on time 이라고 하며, at 이나 by 는 time 앞에 쓰지 않습니다.",
+  "timecode": "03:29",
+  "example_en": "The traffic was bad, but I got here on time.",
+  "example_ko": "길이 막혔는데 제시간에 도착했어요.",
+  "cloze_en": "The traffic was bad, but I got here ___ time.",
+  "cloze_answer": "on",
+  "cloze_wrong": [
+   "at",
+   "by",
+   "with"
+  ],
+  "kind": "expr",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "We're doing all right.",
+  "ko": "우린 그럭저럭 잘 지내요.",
+  "when_ko": "요즘 어떻게 지내냐는 질문에 괜찮다고 답할 때",
+  "why_ko": "지내는 중이라는 말이라 doing 을 쓰고, all right 은 '아주 좋다'보다 '괜찮다'에 가깝습니다.",
+  "timecode": "03:58",
+  "example_en": "Thanks for asking, we're doing all right.",
+  "example_ko": "물어봐 줘서 고마워요, 우린 잘 지내요.",
+  "cloze_en": "Thanks for asking, we're ___ all right.",
+  "cloze_answer": "doing",
+  "cloze_wrong": [
+   "going",
+   "making",
+   "getting"
+  ],
+  "kind": "expr",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "asleep",
+  "ko": "잠들어 있는",
+  "pos": "형용사",
+  "why_ko": "sleep 은 자는 동작이고, asleep 은 이미 잠든 상태라서 is asleep, fall asleep 처럼 씁니다.",
+  "timecode": "02:34",
+  "example_en": "The baby is asleep.",
+  "example_ko": "아기가 자고 있어요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "nap",
+  "ko": "낮잠 자다",
+  "pos": "동사",
+  "why_ko": "비슷한 말로 sleep 이 있지만, 이건 낮에 잠깐 잘 때만 씁니다.",
+  "timecode": "02:36",
+  "example_en": "I nap after lunch.",
+  "example_ko": "저는 점심 먹고 낮잠 자요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "drive",
+  "ko": "운전하다",
+  "pos": "동사",
+  "why_ko": "비슷한 말로 ride 가 있지만, ride 는 타고 가는 것이고 이건 직접 운전할 때 씁니다.",
+  "timecode": "02:24",
+  "example_en": "I drive to work.",
+  "example_ko": "저는 차로 출근해요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "sit",
+  "ko": "앉다",
+  "pos": "동사",
+  "why_ko": "seat 은 '자리'라는 말이고, 앉는 동작을 말할 때는 sit 을 씁니다.",
+  "timecode": "02:31",
+  "example_en": "Can I sit here?",
+  "example_ko": "여기 앉아도 돼요?",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "class",
+  "ko": "수업",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 lesson 이 있지만, 여러 사람이 모여 듣는 수업은 class 를 더 자주 씁니다.",
+  "timecode": "01:49",
+  "example_en": "I have a class today.",
+  "example_ko": "오늘 수업이 있어요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "place",
+  "ko": "장소, 가게",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 space 가 있지만, space 는 빈 공간이고 이건 식당이나 가게 같은 곳을 가리킵니다.",
+  "timecode": "02:45",
+  "example_en": "This place is really nice.",
+  "example_ko": "이 가게 정말 좋네요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "sometimes",
+  "ko": "가끔",
+  "pos": "부사",
+  "why_ko": "비슷한 말로 often 이 있지만, often 보다 덜 자주일 때 이 말을 씁니다.",
+  "timecode": "01:54",
+  "example_en": "Sometimes I walk to work.",
+  "example_ko": "가끔은 걸어서 출근해요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "teach",
+  "ko": "가르치다",
+  "pos": "동사",
+  "why_ko": "비슷한 말로 learn 이 있지만, learn 은 배우는 쪽이고 이건 가르치는 쪽입니다.",
+  "timecode": "00:12",
+  "example_en": "I teach a yoga class.",
+  "example_ko": "저는 요가 수업을 가르쳐요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "favorite",
+  "ko": "가장 좋아하는",
+  "pos": "형용사",
+  "why_ko": "비슷한 말로 best 가 있지만, 내가 제일 좋아하는 것을 말할 때는 이 말을 씁니다.",
+  "timecode": "02:45",
+  "example_en": "What's your favorite food?",
+  "example_ko": "제일 좋아하는 음식이 뭐예요?",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "husband",
+  "ko": "남편",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 wife 가 있지만, wife 는 아내이고 이건 남편을 소개할 때 씁니다.",
+  "timecode": "02:28",
+  "example_en": "This is my husband.",
+  "example_ko": "제 남편이에요.",
+  "kind": "word",
+  "date": "2026-12-07",
+  "vid": "PDCBgsrigXI"
  }
 ]
