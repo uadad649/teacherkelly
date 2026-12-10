@@ -11003,5 +11003,277 @@
   "kind": "word",
   "date": "2026-12-07",
   "vid": "PDCBgsrigXI"
+ },
+ {
+  "en": "I want to pick up my card.",
+  "ko": "제 카드를 찾으러 왔어요.",
+  "when_ko": "만들어 두었거나 맡겨 둔 물건을 창구에 찾으러 갔을 때",
+  "why_ko": "pick 만 쓰면 '고르다'가 되고, pick up 이어야 '찾아가다'가 됩니다.",
+  "timecode": "00:00",
+  "example_en": "Hi, I want to pick up my order.",
+  "example_ko": "안녕하세요, 주문한 것 찾으러 왔어요.",
+  "cloze_en": "Hi, I want to ___ my order.",
+  "cloze_answer": "pick up",
+  "cloze_wrong": [
+   "pick",
+   "take",
+   "check"
+  ],
+  "kind": "expr",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "Do you have your ID with you?",
+  "ko": "신분증 지금 갖고 계세요?",
+  "when_ko": "상대가 지금 그 물건을 몸에 지니고 있는지 물을 때",
+  "why_ko": "have ... with you 는 '지금 갖고 있냐'이고, bring·carry 를 쓰면 '평소에 들고 다니냐'는 말이 됩니다.",
+  "timecode": "00:02",
+  "example_en": "Do you have your passport with you?",
+  "example_ko": "여권 지금 갖고 계세요?",
+  "cloze_en": "Do you ___ your passport with you?",
+  "cloze_answer": "have",
+  "cloze_wrong": [
+   "take",
+   "bring",
+   "carry"
+  ],
+  "kind": "expr",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "Have you ever had a membership before?",
+  "ko": "전에 회원권 가져 본 적 있으세요?",
+  "when_ko": "상대에게 전에 해 본 적 있는지 경험을 물을 때",
+  "why_ko": "Have you ever ... before? 가 '해 본 적 있냐'는 틀입니다. never 를 넣으면 '한 번도 안 해 봤냐'는 놀람이 됩니다.",
+  "timecode": "00:40",
+  "example_en": "Have you ever had Korean food before?",
+  "example_ko": "전에 한국 음식 먹어 본 적 있어요?",
+  "cloze_en": "Have you ___ had Korean food before?",
+  "cloze_answer": "ever",
+  "cloze_wrong": [
+   "never",
+   "already",
+   "just"
+  ],
+  "kind": "expr",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "Let me take your photo.",
+  "ko": "사진 찍어 드릴게요.",
+  "when_ko": "상대의 사진을 찍어 주겠다고 할 때",
+  "why_ko": "사진은 take 로 찍습니다. Let me 를 앞에 두면 '내가 해 줄게요'가 됩니다.",
+  "timecode": "01:12",
+  "example_en": "Let me take your photo here.",
+  "example_ko": "여기서 사진 찍어 드릴게요.",
+  "cloze_en": "Let me ___ your photo here.",
+  "cloze_answer": "take",
+  "cloze_wrong": [
+   "make",
+   "have",
+   "see"
+  ],
+  "kind": "expr",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "I wasn't ready for this.",
+  "ko": "이건 생각도 못 했네요.",
+  "when_ko": "갑자기 사진을 찍거나 예상 못 한 일이 닥쳤을 때 웃으며",
+  "why_ko": "ready 뒤에 for 를 붙여야 무엇에 대한 준비인지 말할 수 있습니다.",
+  "timecode": "01:16",
+  "example_en": "Oh man, I wasn't ready for the rain.",
+  "example_ko": "아이고, 비 올 줄은 몰랐네요.",
+  "cloze_en": "Oh man, I wasn't ___ for the rain.",
+  "cloze_answer": "ready",
+  "cloze_wrong": [
+   "dressed",
+   "here",
+   "there"
+  ],
+  "kind": "expr",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "How do you say it?",
+  "ko": "그거 어떻게 말해요?",
+  "when_ko": "발음이나 영어로 뭐라고 하는지 모를 때",
+  "why_ko": "say 는 입으로 말하는 것이고, write·spell 을 쓰면 '어떻게 쓰냐'는 질문이 됩니다.",
+  "timecode": "00:55",
+  "example_en": "How do you say this in English?",
+  "example_ko": "이거 영어로 어떻게 말해요?",
+  "cloze_en": "How do you ___ this in English?",
+  "cloze_answer": "say",
+  "cloze_wrong": [
+   "write",
+   "spell",
+   "read"
+  ],
+  "kind": "expr",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "You can keep it if you want.",
+  "ko": "원하시면 가지셔도 돼요.",
+  "when_ko": "필요 없는 물건을 상대가 그냥 가져도 된다고 할 때",
+  "why_ko": "keep 은 돌려주지 않고 계속 갖는 것이고, use 는 잠깐 쓰고 돌려주는 느낌입니다.",
+  "timecode": "03:05",
+  "example_en": "This pen? You can keep it.",
+  "example_ko": "이 펜이요? 가지셔도 돼요.",
+  "cloze_en": "This pen? You can ___ it.",
+  "cloze_answer": "keep",
+  "cloze_wrong": [
+   "use",
+   "try",
+   "buy"
+  ],
+  "kind": "expr",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "Oh, that's cool.",
+  "ko": "오, 멋지네요.",
+  "when_ko": "상대가 한 이야기에 가볍게 맞장구칠 때",
+  "why_ko": "cool 은 날씨가 아니라 '좋다, 멋지다'는 맞장구로 쓰였고, that's 가 상대가 방금 한 말을 가리킵니다.",
+  "timecode": "00:47",
+  "example_en": "You're from Busan? Oh, that's cool.",
+  "example_ko": "부산에서 오셨어요? 오, 좋네요.",
+  "cloze_en": "You're from Busan? Oh, that's ___.",
+  "cloze_answer": "cool",
+  "cloze_wrong": [
+   "cold",
+   "sad",
+   "bad"
+  ],
+  "kind": "expr",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "perfect",
+  "ko": "딱 좋은, 완벽한",
+  "pos": "형용사",
+  "why_ko": "good 은 그냥 좋은 것이고, perfect 는 더 바랄 게 없이 딱 맞을 때 씁니다.",
+  "timecode": "01:01",
+  "example_en": "This seat is perfect.",
+  "example_ko": "이 자리 딱 좋네요.",
+  "kind": "word",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "free",
+  "ko": "무료인, 공짜인",
+  "pos": "형용사",
+  "why_ko": "비슷한 말로 cheap 이 있지만 그건 싸다는 뜻이고, free 는 돈을 아예 안 낼 때 씁니다.",
+  "timecode": "02:19",
+  "example_en": "The water is free.",
+  "example_ko": "물은 무료예요.",
+  "kind": "word",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "gift",
+  "ko": "선물",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 present 가 있지만, gift 는 gift card 처럼 다른 말 앞에 붙여 자주 씁니다.",
+  "timecode": "02:37",
+  "example_en": "This is a gift for you.",
+  "example_ko": "이거 당신 주는 선물이에요.",
+  "kind": "word",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "month",
+  "ko": "달, 한 달",
+  "pos": "명사",
+  "why_ko": "week 는 일주일, year 는 1년입니다. 약 30일이면 month 입니다.",
+  "timecode": "02:44",
+  "example_en": "I'm here for a month.",
+  "example_ko": "여기 한 달 있어요.",
+  "kind": "word",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "decide",
+  "ko": "정하다, 결정하다",
+  "pos": "동사",
+  "why_ko": "비슷한 말로 choose 가 있지만 그건 여러 개 중 고르는 것이고, decide 는 마음을 정하는 것입니다.",
+  "timecode": "02:33",
+  "example_en": "I can't decide.",
+  "example_ko": "못 정하겠어요.",
+  "kind": "word",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "use",
+  "ko": "쓰다, 사용하다",
+  "pos": "동사",
+  "why_ko": "비슷한 말로 spend 가 있지만 그건 돈이나 시간을 쓸 때고, use 는 물건을 쓸 때입니다.",
+  "timecode": "02:48",
+  "example_en": "Can I use this card?",
+  "example_ko": "이 카드 써도 돼요?",
+  "kind": "word",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "print",
+  "ko": "인쇄하다, 뽑다",
+  "pos": "동사",
+  "why_ko": "비슷한 말로 copy 가 있지만 그건 복사하는 것이고, print 는 화면에 있는 것을 종이로 뽑는 것입니다.",
+  "timecode": "02:56",
+  "example_en": "Can you print my ticket?",
+  "example_ko": "제 표 좀 뽑아 주실래요?",
+  "kind": "word",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "weird",
+  "ko": "이상한",
+  "pos": "형용사",
+  "why_ko": "비슷한 말로 strange 가 있지만, 말할 때는 weird 를 더 자주 가볍게 씁니다.",
+  "timecode": "03:06",
+  "example_en": "This tastes weird.",
+  "example_ko": "이거 맛이 이상해요.",
+  "kind": "word",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "roof",
+  "ko": "지붕",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 ceiling 이 있지만 그건 방 안에서 올려다보는 천장이고, roof 는 건물 바깥 지붕입니다.",
+  "timecode": "00:04",
+  "example_en": "We live under one roof.",
+  "example_ko": "우리는 한집에 살아요.",
+  "kind": "word",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "spend",
+  "ko": "(돈·시간을) 쓰다",
+  "pos": "동사",
+  "why_ko": "비슷한 말로 pay 가 있지만 그건 값을 치르는 순간이고, spend 는 돈을 얼마나 쓰는지 말할 때입니다.",
+  "timecode": "00:06",
+  "example_en": "I spend too much.",
+  "example_ko": "저는 돈을 너무 많이 써요.",
+  "kind": "word",
+  "date": "2026-12-11",
+  "vid": "ntiC8irOwM8"
  }
 ]
