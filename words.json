@@ -11275,5 +11275,277 @@
   "kind": "word",
   "date": "2026-12-11",
   "vid": "ntiC8irOwM8"
+ },
+ {
+  "en": "Let's get started.",
+  "ko": "시작해 봅시다.",
+  "when_ko": "요리, 일, 수업처럼 무언가를 이제 막 시작하려 할 때",
+  "why_ko": "get 뒤에 started 가 와야 '시작하자'가 됩니다. get home 은 집에 가자, get dressed 는 옷 입자는 말입니다.",
+  "timecode": "00:30",
+  "example_en": "Everyone is here now, so let's get started.",
+  "example_ko": "이제 다 왔으니 시작합시다.",
+  "cloze_en": "Everyone is here now, so let's get ___.",
+  "cloze_answer": "started",
+  "cloze_wrong": [
+   "home",
+   "dressed",
+   "lost"
+  ],
+  "kind": "expr",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "Not too bad.",
+  "ko": "나쁘지 않았어요. / 그럭저럭 괜찮아요.",
+  "when_ko": "\"바빴죠?\", \"어땠어요?\"라는 물음에 그럭저럭 괜찮았다고 답할 때",
+  "why_ko": "not too bad 는 '심하게 나쁘진 않다', 즉 괜찮다는 말입니다. not too good 이면 반대로 '별로'라는 뜻이 됩니다.",
+  "timecode": "03:32",
+  "example_en": "The flight was long, but it was not too bad.",
+  "example_ko": "비행이 길었지만 그렇게 나쁘진 않았어요.",
+  "cloze_en": "The flight was long, but it was not too ___.",
+  "cloze_answer": "bad",
+  "cloze_wrong": [
+   "good",
+   "busy",
+   "full"
+  ],
+  "kind": "expr",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "It's time to hit the road.",
+  "ko": "이제 출발할 시간이에요.",
+  "when_ko": "집, 가게, 숙소에서 이제 떠나야 할 때",
+  "why_ko": "hit 은 원래 '치다'지만 hit the road 는 통째로 '길을 나서다'입니다. cross the road 는 길을 건너는 것입니다.",
+  "timecode": "02:52",
+  "example_en": "It's getting late, so it's time to hit the road.",
+  "example_ko": "늦어지고 있으니 이제 출발해야겠어요.",
+  "cloze_en": "It's getting late, so it's time to ___ the road.",
+  "cloze_answer": "hit",
+  "cloze_wrong": [
+   "cross",
+   "take",
+   "fix"
+  ],
+  "kind": "expr",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "Everything looks and smells amazing.",
+  "ko": "전부 보기도 좋고 냄새도 정말 좋네요.",
+  "when_ko": "차려진 음식을 처음 보고 먹기 전에 감탄할 때",
+  "why_ko": "아직 먹기 전이라 눈(looks)과 코(smells)로 말합니다. tastes 는 먹어 본 뒤에 쓰는 말입니다.",
+  "timecode": "04:47",
+  "example_en": "Wow, everything on the table looks and smells amazing.",
+  "example_ko": "와, 식탁 위 음식이 전부 보기도 좋고 냄새도 정말 좋네요.",
+  "cloze_en": "Wow, everything on the table looks and ___ amazing.",
+  "cloze_answer": "smells",
+  "cloze_wrong": [
+   "sounds",
+   "tastes",
+   "feels"
+  ],
+  "kind": "expr",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "I always have room for dessert.",
+  "ko": "디저트 들어갈 배는 늘 따로 있어요.",
+  "when_ko": "배는 부르지만 디저트는 먹겠다고 가볍게 웃으며 말할 때",
+  "why_ko": "room 은 여기서 '방'이 아니라 '들어갈 자리'입니다. have room for 를 한 덩어리로 기억하세요.",
+  "timecode": "06:33",
+  "example_en": "I'm full, but I always have room for dessert.",
+  "example_ko": "배는 부른데, 디저트 들어갈 배는 늘 있어요.",
+  "cloze_en": "I'm full, but I always have ___ for dessert.",
+  "cloze_answer": "room",
+  "cloze_wrong": [
+   "time",
+   "money",
+   "plans"
+  ],
+  "kind": "expr",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "Everything was so good.",
+  "ko": "전부 정말 맛있었어요.",
+  "when_ko": "식사를 마치고 식당이나 대접해 준 사람에게 인사할 때",
+  "why_ko": "다 먹고 난 뒤의 인사라서 is 가 아니라 was 를 씁니다.",
+  "timecode": "06:57",
+  "example_en": "Everything was so good, thank you.",
+  "example_ko": "전부 정말 맛있었어요, 감사합니다.",
+  "cloze_en": "Everything ___ so good, thank you.",
+  "cloze_answer": "was",
+  "cloze_wrong": [
+   "is",
+   "looks",
+   "smells"
+  ],
+  "kind": "expr",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "Call me anytime.",
+  "ko": "언제든 전화해요.",
+  "when_ko": "헤어지거나 통화를 끝내며 편하게 연락하라고 할 때",
+  "why_ko": "anytime 은 '정해진 때 없이 언제든'이라 맨 끝에 붙습니다. tonight, later 는 때를 정해 버립니다.",
+  "timecode": "07:47",
+  "example_en": "This is my number, so call me anytime.",
+  "example_ko": "이게 제 번호니까 언제든 전화해요.",
+  "cloze_en": "This is my number, so call me ___.",
+  "cloze_answer": "anytime",
+  "cloze_wrong": [
+   "tonight",
+   "later",
+   "tomorrow"
+  ],
+  "kind": "expr",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "Have a good night.",
+  "ko": "좋은 밤 보내세요.",
+  "when_ko": "저녁에 사람과 헤어지거나 가게를 나설 때",
+  "why_ko": "Have a good ___ 는 헤어질 때 쓰는 인사 틀입니다. 어두운 저녁이면 night 를 넣습니다.",
+  "timecode": "07:52",
+  "example_en": "It's already dark outside, so have a good night.",
+  "example_ko": "벌써 밖이 어두우니, 좋은 밤 보내세요.",
+  "cloze_en": "It's already dark outside, so have a good ___.",
+  "cloze_answer": "night",
+  "cloze_wrong": [
+   "morning",
+   "day",
+   "lunch"
+  ],
+  "kind": "expr",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "hungry",
+  "ko": "배고픈",
+  "pos": "형용사",
+  "why_ko": "철자가 비슷한 angry 는 '화난'입니다. 앞에 h 가 붙어야 배고픈 것입니다.",
+  "timecode": "01:15",
+  "example_en": "I'm so hungry right now.",
+  "example_ko": "지금 너무 배고파요.",
+  "kind": "word",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "full",
+  "ko": "배부른",
+  "pos": "형용사",
+  "why_ko": "full 은 '가득 찬'인데 사람에게 쓰면 배부르다는 뜻입니다. 비슷한 fill 은 '채우다'라는 동작입니다.",
+  "timecode": "05:46",
+  "example_en": "No more, thanks. I'm full.",
+  "example_ko": "그만 주세요, 고마워요. 배불러요.",
+  "kind": "word",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "excited",
+  "ko": "신이 난, 기대되는",
+  "pos": "형용사",
+  "why_ko": "exciting 은 일이나 물건이 신난다고 할 때 쓰고, 내 기분이 신날 때는 excited 입니다.",
+  "timecode": "00:52",
+  "example_en": "I'm excited about the trip.",
+  "example_ko": "여행이 기대돼요.",
+  "kind": "word",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "thankful",
+  "ko": "감사하는",
+  "pos": "형용사",
+  "why_ko": "thank 는 '고마워하다'라는 동작이고, thankful 은 고마운 마음이 든 상태입니다.",
+  "timecode": "00:00",
+  "example_en": "I'm thankful for my family.",
+  "example_ko": "가족에게 감사해요.",
+  "kind": "word",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "kitchen",
+  "ko": "부엌",
+  "pos": "명사",
+  "why_ko": "철자가 비슷한 chicken 은 '닭'입니다. kitchen 은 요리하는 곳입니다.",
+  "timecode": "02:14",
+  "example_en": "Mom is in the kitchen.",
+  "example_ko": "엄마는 부엌에 있어요.",
+  "kind": "word",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "bowl",
+  "ko": "(오목한) 그릇",
+  "pos": "명사",
+  "why_ko": "plate 는 납작한 접시이고, bowl 은 밥이나 국을 담는 오목한 그릇입니다.",
+  "timecode": "00:46",
+  "example_en": "A bowl of rice, please.",
+  "example_ko": "밥 한 그릇 주세요.",
+  "kind": "word",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "dishes",
+  "ko": "접시들, 설거지거리",
+  "pos": "명사",
+  "why_ko": "dish 는 접시나 요리인데, do the dishes 라고 하면 설거지를 뜻합니다.",
+  "timecode": "05:49",
+  "example_en": "I'll do the dishes.",
+  "example_ko": "설거지는 제가 할게요.",
+  "kind": "word",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "free",
+  "ko": "공짜인, 무료인",
+  "pos": "형용사",
+  "why_ko": "free 를 '자유로운'으로만 알기 쉽지만, 가게나 식당에서는 '돈을 안 내는'이라는 뜻으로 훨씬 많이 씁니다.",
+  "timecode": "06:10",
+  "example_en": "Is the water free?",
+  "example_ko": "물은 무료인가요?",
+  "kind": "word",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "decorate",
+  "ko": "꾸미다, 장식하다",
+  "pos": "동사",
+  "why_ko": "make 는 새로 만드는 것이고, decorate 는 이미 있는 것을 예쁘게 꾸미는 것입니다.",
+  "timecode": "08:09",
+  "example_en": "Let's decorate the tree.",
+  "example_ko": "트리를 꾸며요.",
+  "kind": "word",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "traffic",
+  "ko": "차량 흐름, 교통량",
+  "pos": "명사",
+  "why_ko": "road 는 길 자체이고, traffic 은 그 길 위를 다니는 차들입니다. 차가 막힐 때 씁니다.",
+  "timecode": "03:03",
+  "example_en": "There's a lot of traffic.",
+  "example_ko": "차가 많이 막혀요.",
+  "kind": "word",
+  "date": "2026-12-14",
+  "vid": "PJhb0y-hm8Q"
  }
 ]
