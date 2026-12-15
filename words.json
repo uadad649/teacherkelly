@@ -11547,5 +11547,277 @@
   "kind": "word",
   "date": "2026-12-14",
   "vid": "PJhb0y-hm8Q"
+ },
+ {
+  "en": "I'm not that big of a shopper.",
+  "ko": "저는 쇼핑을 그렇게 많이 하는 편이 아니에요.",
+  "when_ko": "쇼핑 가자는 말에 '난 쇼핑 별로 안 해'라고 할 때",
+  "why_ko": "shop 은 가게, shopper 는 쇼핑하는 사람입니다. big 뒤에 of a 를 붙여 '그렇게 대단한 ~는 아니다'가 됩니다.",
+  "timecode": "00:56",
+  "example_en": "I don't buy much, so I'm not that big of a shopper.",
+  "example_ko": "저는 물건을 많이 안 사요. 쇼핑을 그렇게 즐기는 편이 아니거든요.",
+  "cloze_en": "I don't buy much, so I'm not that big of a ___.",
+  "cloze_answer": "shopper",
+  "cloze_wrong": [
+   "shop",
+   "seller",
+   "store"
+  ],
+  "kind": "expr",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "It's been a long time.",
+  "ko": "오랜만이에요.",
+  "when_ko": "오랜만에 만난 사람에게 반갑게 인사할 때",
+  "why_ko": "long time 이 '오랜 시간'이라서 오랜만이라는 뜻이 됩니다. It was 가 아니라 It's been 을 쓰면 '지금까지 쭉 그랬다'는 느낌이 납니다.",
+  "timecode": "01:32",
+  "example_en": "Hi, Mina! It's been a long time.",
+  "example_ko": "안녕, 미나! 오랜만이야.",
+  "cloze_en": "Hi, Mina! It's been a ___ time.",
+  "cloze_answer": "long",
+  "cloze_wrong": [
+   "short",
+   "good",
+   "hard"
+  ],
+  "kind": "expr",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "How about you?",
+  "ko": "당신은요?",
+  "when_ko": "내 이야기를 한 뒤 상대에게 같은 것을 되물을 때",
+  "why_ko": "How about 뒤에 사람을 넣으면 '그 사람은 어때?'라고 되묻는 말이 됩니다. How are you 는 안부 인사라서 다릅니다.",
+  "timecode": "04:10",
+  "example_en": "I'm from Seoul. How about you?",
+  "example_ko": "저는 서울에서 왔어요. 당신은요?",
+  "cloze_en": "I'm from Seoul. How ___ you?",
+  "cloze_answer": "about",
+  "cloze_wrong": [
+   "are",
+   "were",
+   "can"
+  ],
+  "kind": "expr",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "Did you buy anything?",
+  "ko": "뭐 샀어요?",
+  "when_ko": "쇼핑하고 온 친구나 동료에게 뭘 샀는지 물을 때",
+  "why_ko": "Did 가 앞에 나오면 이미 '지난 일'이 표시되므로 bought 가 아니라 buy 그대로 둡니다.",
+  "timecode": "04:12",
+  "example_en": "You went to the mall. Did you buy anything?",
+  "example_ko": "쇼핑몰 갔었구나. 뭐 샀어?",
+  "cloze_en": "You went to the mall. Did you ___ anything?",
+  "cloze_answer": "buy",
+  "cloze_wrong": [
+   "bought",
+   "buys",
+   "buying"
+  ],
+  "kind": "expr",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "I hope you have a great day.",
+  "ko": "좋은 하루 보내세요.",
+  "when_ko": "가게·호텔에서 나오거나 사람과 헤어질 때 인사로",
+  "why_ko": "하루를 '보내다'는 make 나 take 가 아니라 have 를 씁니다. hope 뒤에 바로 you 를 붙입니다.",
+  "timecode": "04:19",
+  "example_en": "Thanks for your help. I hope you have a great day.",
+  "example_ko": "도와주셔서 고마워요. 좋은 하루 보내세요.",
+  "cloze_en": "Thanks for your help. I hope you ___ a great day.",
+  "cloze_answer": "have",
+  "cloze_wrong": [
+   "make",
+   "take",
+   "get"
+  ],
+  "kind": "expr",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "I got up early.",
+  "ko": "일찍 일어났어요.",
+  "when_ko": "오늘 일찍 일어났다고, 그래서 피곤하다고 말할 때",
+  "why_ko": "get up 은 침대에서 몸을 일으키는 것이고, get on 은 버스·비행기에 타는 것입니다.",
+  "timecode": "03:55",
+  "example_en": "I got up early to catch my flight.",
+  "example_ko": "비행기 타려고 일찍 일어났어요.",
+  "cloze_en": "I got ___ early to catch my flight.",
+  "cloze_answer": "up",
+  "cloze_wrong": [
+   "on",
+   "off",
+   "in"
+  ],
+  "kind": "expr",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "I want to save money.",
+  "ko": "돈을 아끼고 싶어요.",
+  "when_ko": "비싼 것 대신 싼 것을 고르면서 이유를 말할 때",
+  "why_ko": "save 는 돈을 덜 쓰고 남기는 것, spend 는 쓰는 것, make 는 버는 것입니다.",
+  "timecode": "01:10",
+  "example_en": "I want to save money, so I'll take the bus.",
+  "example_ko": "돈을 아끼고 싶어서 버스 탈게요.",
+  "cloze_en": "I want to ___ money, so I'll take the bus.",
+  "cloze_answer": "save",
+  "cloze_wrong": [
+   "spend",
+   "make",
+   "keep"
+  ],
+  "kind": "expr",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "It all worked out.",
+  "ko": "결국 다 잘 됐어요.",
+  "when_ko": "걱정했던 일이 결국 괜찮게 끝났다고 말할 때",
+  "why_ko": "work 만 쓰면 '일하다'이고, 뒤에 out 이 붙어야 '잘 풀리다'가 됩니다.",
+  "timecode": "04:07",
+  "example_en": "The flight was late, but it all worked out.",
+  "example_ko": "비행기가 늦었지만 결국 다 잘 됐어요.",
+  "cloze_en": "The flight was late, but it all worked ___.",
+  "cloze_answer": "out",
+  "cloze_wrong": [
+   "up",
+   "off",
+   "on"
+  ],
+  "kind": "expr",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "line",
+  "ko": "줄",
+  "pos": "명사",
+  "why_ko": "비슷한 말로 row 가 있지만, 사람들이 서서 기다리는 줄은 line 입니다.",
+  "timecode": "00:00",
+  "example_en": "The line is too long.",
+  "example_ko": "줄이 너무 길어요.",
+  "kind": "word",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "online",
+  "ko": "온라인으로, 인터넷으로",
+  "pos": "부사",
+  "why_ko": "internet 은 인터넷 그 자체이고, '인터넷으로 사다'처럼 방법을 말할 때는 online 을 씁니다.",
+  "timecode": "00:08",
+  "example_en": "I usually shop online.",
+  "example_ko": "저는 보통 온라인으로 쇼핑해요.",
+  "kind": "word",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "price",
+  "ko": "가격",
+  "pos": "명사",
+  "why_ko": "cost 도 비슷하지만, 가게에 붙어 있는 가격표 숫자는 price 입니다.",
+  "timecode": "00:16",
+  "example_en": "The prices are so high.",
+  "example_ko": "가격이 너무 비싸요.",
+  "kind": "word",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "spend",
+  "ko": "(돈·시간을) 쓰다",
+  "pos": "동사",
+  "why_ko": "pay 는 계산대에서 값을 치르는 것이고, spend 는 돈을 얼마나 썼는지 말할 때 씁니다.",
+  "timecode": "00:18",
+  "example_en": "I spent too much today.",
+  "example_ko": "오늘 돈을 너무 많이 썼어요.",
+  "kind": "word",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "item",
+  "ko": "물건, 품목",
+  "pos": "명사",
+  "why_ko": "thing 도 비슷하지만, 가게에서 물건을 하나하나 셀 때는 item 을 씁니다.",
+  "timecode": "02:28",
+  "example_en": "I bought three items.",
+  "example_ko": "물건 세 개 샀어요.",
+  "kind": "word",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "sale",
+  "ko": "할인 판매, 세일",
+  "pos": "명사",
+  "why_ko": "sell 은 '팔다'라는 동작이고, sale 은 할인 행사입니다. on sale 은 '할인 중'입니다.",
+  "timecode": "02:40",
+  "example_en": "These shoes are on sale.",
+  "example_ko": "이 신발 할인 중이에요.",
+  "kind": "word",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "cost",
+  "ko": "비용, 드는 돈",
+  "pos": "명사",
+  "why_ko": "price 는 물건에 붙은 값이고, cost 는 기름값·집값처럼 살아가면서 드는 돈에 씁니다.",
+  "timecode": "02:50",
+  "example_en": "The cost of gas is high.",
+  "example_ko": "기름값이 비싸요.",
+  "kind": "word",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "pay",
+  "ko": "돈을 내다, 계산하다",
+  "pos": "동사",
+  "why_ko": "buy 는 물건을 사는 것이고, pay 는 계산할 때 돈이나 카드를 내는 것입니다.",
+  "timecode": "03:28",
+  "example_en": "Can I pay by card?",
+  "example_ko": "카드로 계산해도 돼요?",
+  "kind": "word",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "later",
+  "ko": "나중에",
+  "pos": "부사",
+  "why_ko": "late 는 '늦은, 늦게'이고, later 는 '이따가, 나중에'입니다.",
+  "timecode": "03:31",
+  "example_en": "I'll call you later.",
+  "example_ko": "나중에 전화할게요.",
+  "kind": "word",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
+ },
+ {
+  "en": "store",
+  "ko": "가게",
+  "pos": "명사",
+  "why_ko": "shop 도 같은 뜻이지만 미국에서는 store 를 더 흔히 씁니다.",
+  "timecode": "03:55",
+  "example_en": "The store opens at nine.",
+  "example_ko": "가게는 9시에 열어요.",
+  "kind": "word",
+  "date": "2026-12-16",
+  "vid": "zdFdIyCxEGI"
  }
 ]
